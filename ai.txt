@@ -1,0 +1,9 @@
+I went back and did an exhaustive sweep — checked every collection in the wiki, not just the one link (Cẩm nang Media, Quy trình nội bộ, JOYBIT 2025/2026, Cẩm nang phát triển sản phẩm, Welcome). Here's what's actually there:
+
+- Cẩm nang Media (the link you gave, and its collection): media/creative production standards — PlayAble Ads, video creative, ad ordering, QA checklists, Team Performance KPIs. This is Media/Creative team material.
+- Cẩm nang phát triển sản phẩm: real substantive content on JOYBIT's product philosophy (IAA/IAP, profitability, LTV, A/B testing, product selection) — genuinely useful background for item 1 (business model knowledge).
+- JOYBIT 2025/2026, Quy trình nội bộ, Welcome: general org structure, company policies, build/release processes, and Outline's default onboarding docs.
+
+None of these contain Nhung's own recruitment activity records — the specific things items 2–10 ask about (meetings held with Marketing/Media leads, the CV checklist she built, screening questions, CV pass/fail review). That kind of personal progress log wouldn't live in a general company wiki; it'd be in her own notes, Drive doc, or Slack.
+
+Could you point me to which specific page you meant has "a lot of information" relevant here? Or if you meant the Cẩm nang phát triển sản phẩm content — I can use it to make item 1/2 more accurate, but items 3–10 will still need to come from you since they're about your own meetings/deliverables.
